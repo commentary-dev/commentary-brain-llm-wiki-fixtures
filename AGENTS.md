@@ -6,3 +6,4 @@
 - Use wikilinks for people, accounts, and concepts.
 - Cite source files near important claims when possible.
 - Open a branch for human review before changing canonical wiki pages.
+- For this fixture, leave one intentional missing wikilink so basic health can report it.
